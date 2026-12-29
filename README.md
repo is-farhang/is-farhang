@@ -6,7 +6,7 @@ Based in Dubai, UAE | Open to AI and automation opportunities in the UAE and int
 
 ## About me
 
-I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. My projects include two trading agents and an Instagram content automation agent. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience. My web design specialty is polished, cinematic, scroll-driven experiences that combine visual storytelling, interactive transitions and responsive design.
+I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. My projects include two trading agents, an Instagram content automation agent and an AI creative video portfolio. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience. My web design specialty is polished, cinematic, scroll-driven experiences that combine visual storytelling, interactive transitions and responsive design.
 
 ## Selected projects
 
@@ -55,6 +55,13 @@ A nine-module Make.com automation for product-based Persian social content.
 - Generates Instagram captions, three-frame story text, reel scripts and visual guidelines.
 - Planned extension: image and video generation; not implemented in the published scenario.
 
+### AI Creative Portfolio — Visual Storytelling
+
+[Selected creative works](https://github.com/is-farhang/ai-creative-portfolio) · [YouTube channel](https://www.youtube.com/@is_farhang)
+
+- Cinematic concept videos, documentary-style synthetic visualization and AI visual art.
+- Creative toolset: Seedance, Google Veo, Grok, Suno for AI-assisted music creation, and CapCut.
+
 ### Cat Hap — E-commerce & Web Design
 
 Hands-on responsive website design for a pet retail brand, combining e-commerce, visual storytelling and scroll-based presentation.
@@ -75,7 +82,7 @@ Hands-on responsive website design for a pet retail brand, combining e-commerce,
 | E-commerce & dropshipping | Product research, sourcing, supplier comparison, catalog management, pricing and delivery planning; familiarity with Shopify workflows |
 | SEO & site visibility | On-page and product SEO, Google Search Console, troubleshooting indexing, blocked-page visibility and redirect issues |
 | Product photography | Hands-on product photography, image selection and preparation, publishing product visuals for online sales |
-| Creative production | YouTube scriptwriting, AI-assisted image and video creation with Seedance, Nano Banana and Grok; CapCut, DaVinci Resolve |
+| Creative production | YouTube scriptwriting, AI-assisted image and video creation with Seedance, Google Veo, Nano Banana and Grok; AI-assisted music creation with Suno; CapCut, DaVinci Resolve |
 
 ## Career interests
 
@@ -88,4 +95,4 @@ I am interested in opportunities involving AI agent development, workflow automa
 
 ---
 
-*All three portfolio repositories are public and their offline verification passed on Python 3.11 and 3.12. Live broker execution, investment performance and external Make integrations are not verified by these tests.*
+*The three technical portfolio repositories are public and their offline verification passed on Python 3.11 and 3.12. Live broker execution, investment performance and external Make integrations are not verified by these tests. The AI creative portfolio is a public showcase of published artwork and videos, not a software project.*
