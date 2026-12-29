@@ -12,9 +12,11 @@ I build practical AI agents and automation workflows that connect AI capabilitie
 
 ### Farhang Trade — AI Trading Agent
 
+[Source code](https://github.com/is-farhang/farhang-trade) · [Offline CI: 79 passing tests](https://github.com/is-farhang/farhang-trade/actions/runs/52591627191)
+
 A Python-based trading agent developed using OpenAI and GitHub, built to work with three markets: **Gold, Bitcoin (BTC) and Ethereum (ETH)**.
 
-- Automated opening and closing of trading positions.
+- Automated opening and closing of GOLD positions; BTC and ETH are analytical/observational in the published snapshot.
 - Multi-timeframe analysis: **1m, 2m, 3m, 5m, 15m, 1h, 4h and daily (1D)**.
 - Intelligent take-profit and stop-loss logic for automated position management.
 - Mobile browser interface for viewing and monitoring the agent (display-only).
@@ -33,6 +35,8 @@ A Python-based trading agent developed using OpenAI and GitHub, built to work wi
 </details>
 
 ### TradingAgents V5 — Multi-Asset AI Trading Agent
+
+[Source code](https://github.com/is-farhang/tradingagents-v5) · [Offline CI: 64 passing tests](https://github.com/is-farhang/tradingagents-v5/actions/runs/52591755212)
 
 Worked on and tested a GitHub-based trading-agent system using **Qwen3, Ollama, Google Colab and MetaTrader 5 (MT5)**.
 
@@ -81,4 +85,4 @@ I am interested in opportunities involving AI agent development, workflow automa
 
 ---
 
-*This profile presents my project experience. Project source code and runnable demos have not yet been published in this account.*
+*Both trading-agent portfolio repositories are public and their offline verification passed on Python 3.11 and 3.12. Live broker execution and investment performance are not verified by these tests.*
