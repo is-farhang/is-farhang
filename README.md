@@ -2,11 +2,11 @@
 
 **Independent AI Agent Developer · Workflow Automation · Creative Web Design**
 
-Based in Dubai, UAE | Open to AI and automation roles in Spain with employer visa sponsorship.
+Based in Dubai, UAE | Open to AI and automation opportunities in the UAE and internationally.
 
 ## About me
 
-I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience.
+I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. My projects include two trading agents and an Instagram content automation agent. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience.
 
 ## Selected projects
 
@@ -41,11 +41,11 @@ Hands-on website design for a pet retail brand, combining e-commerce and creativ
 
 ## Career interests
 
-I am interested in opportunities involving AI agent development, workflow automation, and creative technology. I welcome practical technical assessments and project-based collaboration.
+I am interested in opportunities involving AI agent development, workflow automation, and creative technology. I welcome practical technical assessments and project-based collaboration. I am also open to relocating to Spain for a suitable opportunity with employer visa sponsorship.
 
 ## Links
 
-- [Cat Hap](https://cathap.ir)
+- [Cat Hap](https://cathap.co)
 - [YouTube](https://www.youtube.com/@is_farhang)
 
 ---
