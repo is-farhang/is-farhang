@@ -46,11 +46,14 @@ Worked on and tested a GitHub-based trading-agent system using **Qwen3, Ollama, 
 
 ### Instagram Content Automation Agent
 
-An agent designed to automate product-based social media content creation.
+[Source blueprint](https://github.com/is-farhang/instagram-content-agent) · [Offline CI: 12 passing tests](https://github.com/is-farhang/instagram-content-agent/actions/runs/52597835723)
 
-- Receives product photos through WhatsApp.
-- Creates videos and captions for Instagram posts.
-- Generates images for Instagram Stories.
+A nine-module Make.com automation for product-based Persian social content.
+
+- Receives product photos through WhatsApp Business Cloud and stores the original media in Google Drive.
+- Records product details in Google Sheets and extracts name, brand and price from Persian captions using AI.
+- Generates Instagram captions, three-frame story text, reel scripts and visual guidelines.
+- Planned extension: image and video generation; not implemented in the published scenario.
 
 ### Cat Hap — E-commerce & Web Design
 
@@ -85,4 +88,4 @@ I am interested in opportunities involving AI agent development, workflow automa
 
 ---
 
-*Both trading-agent portfolio repositories are public and their offline verification passed on Python 3.11 and 3.12. Live broker execution and investment performance are not verified by these tests.*
+*All three portfolio repositories are public and their offline verification passed on Python 3.11 and 3.12. Live broker execution, investment performance and external Make integrations are not verified by these tests.*
