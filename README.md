@@ -17,6 +17,26 @@ A Python-based trading agent developed using OpenAI and GitHub.
 - Automated opening and closing of trading positions.
 - Mobile browser interface for viewing and monitoring the agent (display-only).
 - AI-assisted development and iterative testing.
+- Read-only dashboard showing Gold, BTC and ETH, market status, technical signals, weighted analysis and multi-timeframe outlooks.
+
+<img width="780" alt="Farhang Trade dashboard: historical AI-assisted portfolio presentation" src="https://github.com/user-attachments/assets/38d1c6c0-8b19-47e3-9d92-f4b6f3902eac" />
+
+*AI-assisted presentation based on historical dashboard photos. It is not a raw screen capture, live market feed or evidence of trading performance.*
+
+<details>
+<summary>Original dashboard photographs (historical reference)</summary>
+
+<img width="200" alt="Original market monitor photo" src="https://github.com/user-attachments/assets/caeb9754-d68a-4c4e-b9f2-24c40c773a44" /> <img width="200" alt="Original weighted analysis photo" src="https://github.com/user-attachments/assets/fa9ac359-80b0-4530-87e4-41e0be78b780" /> <img width="200" alt="Original timeframe outlook photo" src="https://github.com/user-attachments/assets/09d2fd3f-f3a7-4e82-a579-02e83ef7925c" />
+
+</details>
+
+### TradingAgents V5 — Multi-Asset AI Trading Agent
+
+Worked on and tested a GitHub-based trading-agent system using **Qwen3, Ollama, Google Colab and MetaTrader 5 (MT5)**.
+
+- Tested the agent in an MT5 demo environment across 13 instruments.
+- Reviewed agent decisions, execution records and startup logs.
+- Troubleshot connectivity and position-management behavior, including restoring saved configurations.
 
 ### Instagram Content Automation Agent
 
@@ -29,6 +49,12 @@ An agent designed to automate product-based social media content creation.
 ### Cat Hap — E-commerce & Web Design
 
 Hands-on website design for a pet retail brand, combining e-commerce and creative web presentation.
+
+| Desktop website | Mobile web experience |
+| --- | --- |
+| <img width="430" alt="Cat Hap desktop homepage" src="https://github.com/user-attachments/assets/8a81cfe6-ffbc-4777-a775-8b9789671b51" /> | <img width="180" alt="Cat Hap responsive mobile homepage" src="https://github.com/user-attachments/assets/26fcba84-865b-4673-97fa-356591982480" /> |
+
+*Actual screenshots of the live website on desktop and a mobile-sized browser.*
 
 ## Skills & tools
 
@@ -50,4 +76,4 @@ I am interested in opportunities involving AI agent development, workflow automa
 
 ---
 
-*This profile presents my project experience. Project source code and technical demos have not yet been published in this account.*
+*This profile presents my project experience. Project source code and runnable demos have not yet been published in this account.*
