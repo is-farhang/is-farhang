@@ -1,20 +1,22 @@
 # Amir Mohammad Farhangian
 
-**Independent AI Agent Developer · Workflow Automation · Creative Web Design**
+**Independent AI Agent Developer · Workflow Automation · Cinematic Scrollytelling Web Design**
 
 Based in Dubai, UAE | Open to AI and automation opportunities in the UAE and internationally.
 
 ## About me
 
-I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. My projects include two trading agents and an Instagram content automation agent. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience.
+I build practical AI agents and automation workflows that connect AI capabilities with real business and creative tasks. My projects include two trading agents and an Instagram content automation agent. I have hands-on experience prototyping, testing, and refining AI agents, alongside three years of web design experience. My web design specialty is polished, cinematic, scroll-driven experiences that combine visual storytelling, interactive transitions and responsive design.
 
 ## Selected projects
 
 ### Farhang Trade — AI Trading Agent
 
-A Python-based trading agent developed using OpenAI and GitHub.
+A Python-based trading agent developed using OpenAI and GitHub, built to work with three markets: **Gold, Bitcoin (BTC) and Ethereum (ETH)**.
 
 - Automated opening and closing of trading positions.
+- Multi-timeframe analysis: **1m, 2m, 3m, 5m, 15m, 1h, 4h and daily (1D)**.
+- Intelligent take-profit and stop-loss logic for automated position management.
 - Mobile browser interface for viewing and monitoring the agent (display-only).
 - AI-assisted development and iterative testing.
 - Read-only dashboard showing Gold, BTC and ETH, market status, technical signals, weighted analysis and multi-timeframe outlooks.
@@ -48,7 +50,7 @@ An agent designed to automate product-based social media content creation.
 
 ### Cat Hap — E-commerce & Web Design
 
-Hands-on website design for a pet retail brand, combining e-commerce and creative web presentation.
+Hands-on responsive website design for a pet retail brand, combining e-commerce, visual storytelling and scroll-based presentation.
 
 | Desktop website | Mobile web experience |
 | --- | --- |
@@ -62,7 +64,7 @@ Hands-on website design for a pet retail brand, combining e-commerce and creativ
 | --- | --- |
 | AI & automation | AI agent prototyping, workflow automation, OpenAI, API experimentation |
 | Development | Python, GitHub, AI-assisted development, testing and troubleshooting |
-| Web & e-commerce | Website design, Wix, interactive web experiences |
+| Web & e-commerce | Website design, Wix, cinematic scrollytelling, scroll-driven motion, responsive and interactive web experiences |
 | Creative production | YouTube scriptwriting, AI-assisted video creation, CapCut, DaVinci Resolve |
 
 ## Career interests
