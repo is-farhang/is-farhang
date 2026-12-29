@@ -64,8 +64,9 @@ Hands-on responsive website design for a pet retail brand, combining e-commerce,
 | --- | --- |
 | AI & automation | AI agent prototyping, workflow automation, OpenAI, API experimentation |
 | Development | Python, GitHub, AI-assisted development, testing and troubleshooting |
-| Web & e-commerce | Website design, Wix, cinematic scrollytelling, scroll-driven motion, responsive and interactive web experiences |
-| Creative production | YouTube scriptwriting, AI-assisted video creation, CapCut, DaVinci Resolve |
+| Web design | Hands-on Wix and Wix Studio, cinematic scrollytelling, scroll-driven motion, responsive and interactive web experiences |
+| E-commerce & dropshipping | Product research, sourcing, supplier comparison, catalog management, pricing and delivery planning; familiarity with Shopify workflows |
+| Creative production | YouTube scriptwriting, AI-assisted image and video creation with Seedance, Nano Banana and Grok; CapCut, DaVinci Resolve |
 
 ## Career interests
 
