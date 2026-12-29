@@ -66,6 +66,8 @@ Hands-on responsive website design for a pet retail brand, combining e-commerce,
 | Development | Python, GitHub, AI-assisted development, testing and troubleshooting |
 | Web design | Hands-on Wix and Wix Studio, cinematic scrollytelling, scroll-driven motion, responsive and interactive web experiences |
 | E-commerce & dropshipping | Product research, sourcing, supplier comparison, catalog management, pricing and delivery planning; familiarity with Shopify workflows |
+| SEO & site visibility | On-page and product SEO, Google Search Console, troubleshooting indexing, blocked-page visibility and redirect issues |
+| Product photography | Hands-on product photography, image selection and preparation, publishing product visuals for online sales |
 | Creative production | YouTube scriptwriting, AI-assisted image and video creation with Seedance, Nano Banana and Grok; CapCut, DaVinci Resolve |
 
 ## Career interests
